@@ -138,9 +138,24 @@
           }
         ],
         "total": "4_2",
-        "powerUnit": "kW"
+        "powerUnit": "kW",
+        "overlay": {
+          "page": 1,
+          "search": [
+            0.5,
+            0.65,
+            0.99,
+            0.98
+          ],
+          "columnFractions": [
+            0,
+            0.49,
+            0.68,
+            1
+          ]
+        }
       }
     }
   ],
-  "revision": 5
+  "revision": 6
 }
