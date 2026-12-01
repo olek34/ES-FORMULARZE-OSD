@@ -72,6 +72,35 @@
               }
             }
           ]
+        },
+        {
+          "id": "connectionNumbers",
+          "label": "Dane przyłącza",
+          "type": "text-fields",
+          "columns": 1,
+          "fields": [
+            {
+              "id": "ppe1",
+              "label": "Nr PPE (przyłącze pierwsze)",
+              "pdfField": "Nr PPE (przyłącze pierwsze)  1",
+              "match": "nr ppe przyłącze pierwsze"
+            },
+            {
+              "id": "ppe2",
+              "label": "Nr PPE (przyłącze drugie)*",
+              "match": "nr ppe przyłącze drugie"
+            },
+            {
+              "id": "meter1",
+              "label": "Nr licznika energii elektrycznej (przyłącze pierwsze)",
+              "match": "nr licznika energii elektrycznej przyłącze pierwsze"
+            },
+            {
+              "id": "meter2",
+              "label": "Nr licznika energii elektrycznej (przyłącze drugie)*",
+              "match": "nr licznika energii elektrycznej przyłącze drugie"
+            }
+          ]
         }
       ]
     }
