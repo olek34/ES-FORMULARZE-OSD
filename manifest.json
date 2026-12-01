@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "forms": [
+    {
+      "id": "stoen-micro-20250519",
+      "operator": "Stoen Operator sp. z o.o.",
+      "title": "Zgłoszenie przyłączenia mikroinstalacji do sieci",
+      "version": "2025-05-19",
+      "pages": 7,
+      "pdf": "STOEN/STOEN - Zgłoszenie przyłączenia mikroinstalacji do sieci.pdf",
+      "legacyMapping": "stoen",
+      "sections": [
+        {
+          "id": "requestType",
+          "label": "Proszę potraktować niniejsze pismo jako:",
+          "type": "exclusive-checkbox",
+          "columns": 2,
+          "options": [
+            {
+              "id": "micro",
+              "label": "zgłoszenie przyłączenia mikroinstalacji do sieci",
+              "span": 1,
+              "mark": {
+                "page": 1,
+                "x": 0.06746031746031746,
+                "y": 0.37797619047619047,
+                "size": 0.015873015873015872
+              }
+            },
+            {
+              "id": "micro_bess",
+              "label": "zgłoszenie przyłączenia mikroinstalacji z magazynem energii do sieci",
+              "span": 1,
+              "mark": {
+                "page": 1,
+                "x": 0.5218253968253969,
+                "y": 0.37896825396825395,
+                "size": 0.015873015873015872
+              }
+            },
+            {
+              "id": "bess",
+              "label": "zgłoszenie przyłączenia magazynu energii do przyłączonej mikroinstalacji",
+              "span": 1,
+              "mark": {
+                "page": 1,
+                "x": 0.06746031746031746,
+                "y": 0.4017857142857143,
+                "size": 0.015873015873015872
+              }
+            },
+            {
+              "id": "conditions",
+              "label": "wniosek o określenie warunków przyłączenia mikroinstalacji do sieci",
+              "span": 1,
+              "mark": {
+                "page": 1,
+                "x": 0.5218253968253969,
+                "y": 0.4017857142857143,
+                "size": 0.015873015873015872
+              }
+            },
+            {
+              "id": "conditional",
+              "label": "zgłoszenie przyłączenia mikroinstalacji do sieci, a w przypadku braku spełnienia warunków zgłoszenia – jako wniosek o określenie warunków przyłączenia mikroinstalacji do sieci",
+              "span": 2,
+              "mark": {
+                "page": 1,
+                "x": 0.06746031746031746,
+                "y": 0.4255952380952381,
+                "size": 0.015873015873015872
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
