@@ -118,8 +118,29 @@
             }
           ]
         }
-      ]
+      ],
+      "generationTable": {
+        "rows": [
+          {
+            "type": "1",
+            "power": "1_2",
+            "count": "1_3"
+          },
+          {
+            "type": "2",
+            "power": "2_2",
+            "count": "2_3"
+          },
+          {
+            "type": "3",
+            "power": "3_2",
+            "count": "3_3"
+          }
+        ],
+        "total": "4_2",
+        "powerUnit": "kW"
+      }
     }
   ],
-  "revision": 4
+  "revision": 5
 }
